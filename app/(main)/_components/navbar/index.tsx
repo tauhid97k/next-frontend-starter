@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import ProfileDropdown from "./profile-dropdown";
+import ProfileDropdown from "@/components/ui/profile-dropdown";
 import { ThemeSwitcher } from "@/components/ui/theme-switcher";
 
 const Navbar = () => {

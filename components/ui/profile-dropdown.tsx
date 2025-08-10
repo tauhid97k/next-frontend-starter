@@ -30,16 +30,16 @@ const ProfileDropdown = () => {
       </DropdownTrigger>
       <DropdownItems>
         <DropdownItem>
-          <Link href="#">
+          <Link href="/admin/profile">
             <UserRound className="icon opacity-60" aria-hidden="true" />
             <span>Profile</span>
           </Link>
         </DropdownItem>
         <DropdownItem>
-          <Link href="#">
+          <button onClick={() => {}}>
             <LogOut className="icon opacity-60" aria-hidden="true" />
             <span>Logout</span>
-          </Link>
+          </button>
         </DropdownItem>
       </DropdownItems>
     </Dropdown>

@@ -36,6 +36,26 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+
+  --animate-collapsible-expand: collapsible-expand 0.2s ease-out;
+  --animate-collapsible-collapse: collapsible-collapse 0.2s ease-out;
+
+  @keyframes collapsible-expand {
+    from {
+      height: 0px;
+    }
+    to {
+      height: var(--radix-collapsible-content-height);
+    }
+  }
+  @keyframes collapsible-collapse {
+    from {
+      height: var(--radix-collapsible-content-height);
+    }
+    to {
+      height: 0px;
+    }
+  }
 }
 
 :root {
