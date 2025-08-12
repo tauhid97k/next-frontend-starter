@@ -1,6 +1,6 @@
 import SidebarToggle from "./sidebar-toggle";
-import { ThemeSwitcher } from "@/components/ui/theme-switcher";
 import ProfileDropdown from "@/components/ui/profile-dropdown";
+import { ThemeSwitcher } from "@/components/ui/theme-switcher";
 
 const Header = () => {
   return (

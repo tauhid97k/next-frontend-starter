@@ -8,7 +8,7 @@ import {
   DropdownItems,
   DropdownTrigger,
 } from "@/components/ui/dropdown";
-import { ChevronDown, LogOut, UserRound } from "lucide-react";
+import { ChevronDown, LayoutGrid, LogOut, UserRound } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 
@@ -29,6 +29,12 @@ const ProfileDropdown = () => {
         <ChevronDown className="opacity-60" aria-hidden="true" />
       </DropdownTrigger>
       <DropdownItems>
+        <DropdownItem>
+          <Link href="/admin">
+            <LayoutGrid className="icon opacity-60" aria-hidden="true" />
+            <span>Dashboard</span>
+          </Link>
+        </DropdownItem>
         <DropdownItem>
           <Link href="/admin/profile">
             <UserRound className="icon opacity-60" aria-hidden="true" />
